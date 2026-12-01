@@ -1,0 +1,12 @@
+App(
+    appid="yeetuz_logbook",
+    name="YEETUZ-X Logbook",
+    apptype=FlipperAppType.EXTERNAL,
+    entry_point="yeetuz_logbook_app",
+    stack_size=4 * 1024,
+    fap_category="Tools",
+    fap_description="Engagement logbook: append-only timestamped field notes stored on SD. Type notes on-device, drop session markers, review the running log. Evidence that lives on the device, not a napkin.",
+    fap_author="yeetuz-x",
+    fap_version="1.0",
+    requires=["gui", "notification", "storage"],
+)

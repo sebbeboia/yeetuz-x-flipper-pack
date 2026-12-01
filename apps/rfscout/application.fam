@@ -1,0 +1,11 @@
+App(
+    appid="yeetuz_rfscout",
+    name="YEETUZ-X RF Scout",
+    apptype=FlipperAppType.EXTERNAL,
+    entry_point="yeetuz_rfscout_app",
+    stack_size=4 * 1024,
+    fap_category="Sub-GHz",
+    fap_description="Passiv Sub-GHz RSSI-skanner (intern CC1101) + SD-logg. Kun mottak, ingen TX.",
+    fap_author="yeetuz-x",
+    fap_version="1.0",
+)

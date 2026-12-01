@@ -1,0 +1,12 @@
+App(
+    appid="yeetuz_nfc_profiler",
+    name="YEETUZ-X NFC Profiler",
+    apptype=FlipperAppType.EXTERNAL,
+    entry_point="yeetuz_nfc_profiler_app",
+    stack_size=4 * 1024,
+    fap_category="NFC",
+    fap_description="Passiv NFC-kortprofiler. Auto-detekterer protokoll(er), leser UID/ATQA/SAK/ISO14443-4-stotte, gjetter kortfamilie og minne-layout, skriver rapport + logg til SD. Kun lesing, ingen skriving/emulering.",
+    fap_author="yeetuz-x",
+    fap_version="1.0",
+    requires=["gui", "notification", "storage"],
+)

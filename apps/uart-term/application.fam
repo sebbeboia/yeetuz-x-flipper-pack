@@ -1,0 +1,12 @@
+App(
+    appid="yeetuz_uart_term",
+    name="YEETUZ-X UART Term",
+    apptype=FlipperAppType.EXTERNAL,
+    entry_point="yeetuz_uart_term_app",
+    stack_size=4 * 1024,
+    fap_category="GPIO",
+    fap_description="Serial console bridge: pin 13(TX)/14(RX)/11(GND) to a target's UART header. Live RX with scrollback, send typed lines / Enter / Ctrl-C, optional session log to SD. For bring-up/console access on hardware you are authorized to test.",
+    fap_author="yeetuz-x",
+    fap_version="1.0",
+    requires=["gui", "notification", "storage"],
+)

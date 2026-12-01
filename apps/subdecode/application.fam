@@ -1,0 +1,12 @@
+App(
+    appid="yeetuz_subdecode",
+    name="YEETUZ-X Sub Decode",
+    apptype=FlipperAppType.EXTERNAL,
+    entry_point="yeetuz_subdecode_app",
+    stack_size=4 * 1024,
+    fap_category="Sub-GHz",
+    fap_description="Passive Sub-GHz OOK protocol decoder dashboard: live-decode remotes/sensors, show fields, log",
+    fap_author="yeetuz-x",
+    fap_version="1.0",
+    requires=["gui", "notification", "storage"],
+)

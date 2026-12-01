@@ -1,0 +1,11 @@
+App(
+    appid="yeetuz_spectrum",
+    name="YEETUZ-X Spectrum",
+    apptype=FlipperAppType.EXTERNAL,
+    entry_point="yeetuz_spectrum_app",
+    stack_size=4 * 1024,
+    fap_category="Sub-GHz",
+    fap_description="Passiv Sub-GHz spektrum-waterfall over valgt band (intern CC1101). Kun mottak.",
+    fap_author="yeetuz-x",
+    fap_version="1.0",
+)
